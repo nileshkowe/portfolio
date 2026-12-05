@@ -1,0 +1,15 @@
+.studio-systems{background:#e6e0d2;color:#20211f;padding:clamp(3rem,8vw,9rem) clamp(1.25rem,5vw,6rem)}
+.studio-systems__shell{margin:auto;max-width:1500px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1.25rem,3vw,4rem)}
+.studio-systems__intro{grid-column:span 5}
+.studio-systems__intro>p:first-child{font:600 .72rem/1.4 var(--font-mono,monospace);letter-spacing:.08em}
+.studio-systems h2{font-family:var(--font-display,inherit);font-size:clamp(3rem,6vw,7rem);letter-spacing:-.085em;line-height:.9;margin:1.5rem 0}
+.studio-systems__diagram{grid-column:span 7;align-self:end}
+.studio-systems__stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#827b6e;border:1px solid #827b6e}
+.studio-systems__stages button{background:#f3f0e8;color:#20211f;text-align:left;padding:clamp(.55rem,1.6vw,1.5rem);cursor:pointer;min-height:4rem;transition:background 160ms,color 160ms}
+.studio-systems__stages button span{display:block;font:.7rem var(--font-mono,monospace);margin-bottom:.5rem}
+.studio-systems__stages button[aria-pressed=true]{background:#20211f;color:#f3f0e8}
+.studio-systems__stages button:hover{box-shadow:inset 0 -4px #f05a28}
+.studio-systems__detail{min-height:9rem;padding:1.4rem 0 0;max-width:52ch}
+.studio-systems__detail h3{font-size:1.3rem;font-weight:650;margin:0 0 .5rem}
+@media(max-width:760px){.studio-systems__intro,.studio-systems__diagram{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.studio-systems__stages button{transition:none}}

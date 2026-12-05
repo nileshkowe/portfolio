@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Projects",
+  title: "Selected Work",
   description:
-    "Explore projects by Nilesh Kowe — full-stack web applications, AI/ML solutions, and developer tools built with React, Next.js, and Python.",
+    "Explore selected work by Nilesh Kowe across digital pathology, applied machine learning, computer vision and software systems.",
   openGraph: {
-    title: "Projects | Nilesh Kowe",
-    description:
-      "Explore projects by Nilesh Kowe — full-stack web applications, AI/ML solutions, and developer tools.",
+    title: "Selected Work | Nilesh Kowe",
+    description: "Projects across digital pathology, applied machine learning, computer vision and software systems.",
   },
+  alternates: { canonical: "/projects" },
 };
 
 export default function ProjectsLayout({

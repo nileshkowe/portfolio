@@ -1,34 +1,16 @@
-/**
- * @file Home page for the portfolio website.
- * Aggregates all the sections for the main landing page.
- */
+import type { Metadata } from "next";
+import dynamic from "next/dynamic";
+import About from "@/components/studio/About";
+import Contact from "@/components/studio/Contact";
+import Hero from "@/components/studio/Hero";
+import Work from "@/components/studio/WorkSection";
+import Systems from "@/components/studio/Systems";
 
-import * as loggerModule from "@/logger";
-import HeroSection from "@/app/(sections)/home/HeroSection";
-import InteractiveSection from "@/app/(sections)/home/InteractiveSection";
-import QuoteSection from "@/app/(sections)/home/QuoteSection";
-import ProjectsSection from "@/app/(sections)/home/ProjectsSection";
-import SkillsSection from "@/app/(sections)/home/SkillsSection";
-import AboutMeSection from "@/app/(sections)/home/AboutMeSection";
-import ContactSection from "@/app/(sections)/home/ContactSection";
+const Lab = dynamic(() => import("@/components/studio/Lab"));
+const Choreography = dynamic(() => import("@/components/studio/Choreography"));
 
-/**
- * Home page component.
- * Renders the main sections of the portfolio.
- * @returns {JSX.Element} The Home page.
- */
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
 export default function HomePage() {
-  loggerModule.info("Home page rendering");
-
-  return (
-    <div className="flex flex-col items-center justify-center">
-      <HeroSection />
-      <InteractiveSection />
-      <ProjectsSection />
-      <AboutMeSection />
-      <QuoteSection />
-      <SkillsSection />
-      <ContactSection />
-    </div>
-  );
+  return <><Hero /><Work /><Systems /><Choreography /><Lab /><About /><Contact /></>;
 }

@@ -1,40 +1,29 @@
-# Personal Portfolio Website
+# Nilesh Kowe · Portfolio
 
-This is a personal portfolio website for Nilesh, a Software Developer and AI/ML Engineer.
-
-Built with:
-- Next.js (React Framework)
-- TypeScript
-- Tailwind CSS
-- Anime.js (for animations)
+An AI/ML engineering portfolio with a project archive, case studies, and a browser-based engineering lab. The project illustrations and lab inputs are synthetic. They contain no customer captures or production data.
 
 ## Development
 
-To run the development server:
+From the repository root:
 
-```bash
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Use the development URL printed by Next.js. For a production-mode smoke check:
 
-## Learn More
+```sh
+npm run lint
+npm exec -- tsc --noEmit
+npm run build
+npm start -- --hostname 0.0.0.0 --port 3000
+```
 
-To learn more about Next.js, take a look at the following resources:
+Geist and Geist Mono are served from `public/fonts` under the SIL Open Font License. Building does not require Google Fonts access.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact configuration
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The site links directly to the email address published in the résumé. The optional `POST /api/contact` integration accepts JSON with `name`, `email`, and `message`. Without `RESEND_API_KEY`, a valid request returns HTTP 503 and supplies the direct email address. A provider failure returns HTTP 502. The build does not require a key.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For production delivery, set `RESEND_API_KEY` through deployment secrets and set `RESEND_FROM_EMAIL` to a sender authorized by your Resend account. Use `RESEND_TO_EMAIL` to configure a different inbox if needed. Restrict API usage through your hosting platform if exposing a public form.
