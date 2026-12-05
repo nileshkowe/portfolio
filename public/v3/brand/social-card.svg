@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08090C"/>
+      <stop offset=".54" stop-color="#0E1119"/>
+      <stop offset="1" stop-color="#111A32"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="625" y1="116" x2="1150" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A3342"/>
+      <stop offset=".24" stop-color="#CBD1DC"/>
+      <stop offset=".48" stop-color="#687282"/>
+      <stop offset=".68" stop-color="#F0F0EC"/>
+      <stop offset=".83" stop-color="#7E8998"/>
+      <stop offset="1" stop-color="#313A49"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="604" y1="570" x2="1160" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5271FF" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#5271FF"/>
+      <stop offset="1" stop-color="#5271FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 95H1200M0 535H1200" stroke="#A8AFBD" stroke-opacity=".15"/>
+  <path d="M10 467L176 318C213 285 255 248 290 205L342 145L390 188L336 249C298 290 261 326 223 360L58 510Z" fill="#08090C"/>
+  <path d="M10 467L176 318C213 285 255 248 290 205L342 145L390 188L336 249C298 290 261 326 223 360L58 510Z" fill="url(#metal)"/>
+  <path d="M30 471L188 328C226 294 267 254 303 212L349 159" stroke="url(#edge)" stroke-width="4"/>
+  <path d="M640 145C745 181 809 260 871 340L915 395C969 462 1036 507 1130 527L1155 479C1066 452 1002 394 950 329L899 266C830 177 756 115 650 94Z" fill="#10151E" stroke="#08090C" stroke-width="4"/>
+  <path d="M640 145C745 181 809 260 871 340L915 395C969 462 1036 507 1130 527L1155 479C1066 452 1002 394 950 329L899 266C830 177 756 115 650 94Z" fill="url(#metal)" opacity=".86"/>
+  <path d="M75 115H108" stroke="#5271FF" stroke-width="4"/>
+  <path d="M34 553V77L55 116L76 77V553" stroke="#F0F0EC" stroke-width="3"/>
+  <text x="99" y="281" fill="#F0F0EC" font-family="Bricolage Grotesque, Geist, Arial, sans-serif" font-size="140" font-weight="700" letter-spacing="-7">NILESH</text>
+  <text x="106" y="376" fill="#A8AFBD" font-family="Instrument Serif, Georgia, serif" font-size="84" font-style="italic">In <tspan fill="#5271FF">Progress.</tspan></text>
+  <text x="106" y="448" fill="#A8AFBD" font-family="Geist Mono, monospace" font-size="14" letter-spacing="3">INTELLIGENCE / BUILDING / EXPERIMENTS / CREATIVITY / VENTURES / JOURNEY</text>
+  <text x="106" y="578" fill="#8F97A8" font-family="Geist Mono, monospace" font-size="12" letter-spacing="2.5">NILESH KOWE  ·  PUNE, INDIA  ·  2026</text>
+</svg>

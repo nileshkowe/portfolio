@@ -46,7 +46,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Web app for keypoint detection and histology analysis built for Tata Memorial Hospital.',
     longDescription:
       'Full-stack web application enabling keypoint detection and histology analysis for Tissue Microarray (TMA). Frontend built with React; backend with Python Flask. Utilizes PyTorch-based DNNs for inference, OpenCV/PIL for image processing, Konva.js for rich annotations, and SQLite for storage.',
-    image: '/images/projects/tma-histology-app.png',
+    image: '/images/projects/tma-histology-app.webp',
     technologies: ['React', 'TypeScript', 'Flask', 'PyTorch', 'OpenCV', 'PIL', 'Konva.js', 'SQLite'],
     category: 'fullstack',
     featured: true,
@@ -59,7 +59,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'End-to-end digital pathology platform with advanced tooling and viewers.',
     longDescription:
       'Comprehensive digital pathology platform providing image viewing, annotation workflows, and extensible analysis pipelines tailored for histopathology and cytology use-cases.',
-    image: '/images/projects/iamrit-platform.png',
+    image: '/images/projects/iamrit-platform.webp',
     technologies: ['React', 'TypeScript', 'Node.js', 'Python', 'Flask'],
     category: 'fullstack',
     featured: true,
@@ -72,7 +72,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Interactive viewer for oral cytology slides and annotations.',
     longDescription:
       'Interactive web viewer for oral cytology that supports large imagery, annotations, and streamlined review workflows.',
-    image: '/images/projects/oral-cytology-viewer.png',
+    image: '/images/projects/oral-cytology-viewer.webp',
     technologies: ['React', 'TypeScript', 'OpenSeadragon', 'Konva.js'],
     category: 'frontend',
     year: '2024',
@@ -84,7 +84,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Whole-slide image processing pipeline for cytology analysis.',
     longDescription:
       'Automated pipeline to process whole slide images (WSIs) for cytology data analysis, including preprocessing, tiling, and inference-ready outputs.',
-    image: '/images/projects/wsi-cytology-pipeline.png',
+    image: '/images/projects/wsi-cytology-pipeline.webp',
     technologies: ['Python', 'PyTorch', 'OpenCV', 'NumPy'],
     category: 'ai',
     year: '2024',
@@ -96,7 +96,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Tokenization-driven DGA detection reducing false negatives over LSTMs.',
     longDescription:
       'Domain Generation Algorithm (DGA) detection leveraging GPT, BERT, and BLOOM tokenizers over domain strings. Compared entropy and token-length features to reduce false negatives observed in LSTM-based baselines.',
-    image: '/images/projects/dga-detection.png',
+    image: '/images/projects/dga-detection.webp',
     technologies: ['Python', 'PyTorch', 'Transformers', 'BERT', 'GPT', 'BLOOM'],
     category: 'ai',
     year: '2024',
@@ -108,7 +108,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'UNet segmentation + YOLO detection for industrial defects.',
     longDescription:
       'Hybrid approach combining UNet segmentation and YOLO object detection to identify cracks, holes, chamfers, and axle rings from industrial camera inputs.',
-    image: '/images/projects/flywheel-fault-ai.png',
+    image: '/images/projects/flywheel-fault-ai.webp',
     technologies: ['Python', 'PyTorch', 'UNet', 'YOLO', 'OpenCV'],
     category: 'ai',
     year: '2024',
@@ -120,7 +120,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Compare WSIs for blur, pen marks, and tissue folds via sliders/blends.',
     longDescription:
       'Streamlit-based tool to compare tissue WSIs for blur levels, pen marks, and tissue folds with interactive slider and blend overlays to aid quality control.',
-    image: '/images/projects/streamlit-image-compare.png',
+    image: '/images/projects/streamlit-image-compare.webp',
     technologies: ['Python', 'Streamlit', 'OpenCV', 'Pillow'],
     category: 'tool',
     year: '2024',
@@ -132,7 +132,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Stitch microscopy frames into coherent WSIs.',
     longDescription:
       'Image stitching pipeline to reconstruct whole slide images from microscopy frame sequences with robust alignment and blending.',
-    image: '/images/projects/microscopy-stitching.png',
+    image: '/images/projects/microscopy-stitching.webp',
     technologies: ['Python', 'OpenCV', 'NumPy', 'scikit-image'],
     category: 'ai',
     year: '2025',
@@ -144,7 +144,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Simulated data exfiltration to GitHub/Dropbox on Windows.',
     longDescription:
       'Adversary emulation using MITRE Caldera to simulate data exfiltration on Windows devices, including exfil to GitHub and Dropbox for blue-team validation.',
-    image: '/images/projects/caldera-red-team.png',
+    image: '/images/projects/caldera-red-team.webp',
     technologies: ['Caldera', 'Windows', 'PowerShell'],
     category: 'tool',
     year: '2025',
@@ -156,7 +156,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'WSI + annotation handling, ROI creation, and patch extraction.',
     longDescription:
       'End-to-end management of WSIs and doctor annotations, including square ROI creation, QuPath annotation handling, patch extraction, and GeoJSON merging.',
-    image: '/images/projects/icmr-wsi-pipeline.png',
+    image: '/images/projects/icmr-wsi-pipeline.webp',
     technologies: ['Python', 'GeoJSON', 'QuPath', 'pyvips'],
     category: 'tool',
     year: '2024-2025',
@@ -168,7 +168,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Researching DICOM viewing integration for i-AMRIT.',
     longDescription:
       'In-progress research and integration planning to add OHIF-based DICOM viewing backed by Orthanc for radiology workflows inside i-AMRIT.',
-    image: '/images/projects/ohif-orthanc-integration.png',
+    image: '/images/projects/ohif-orthanc-integration.webp',
     technologies: ['OHIF', 'Orthanc', 'DICOM', 'React'],
     category: 'frontend',
     year: '2025',
@@ -180,7 +180,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Exploration with pyRevit/RevitPythonShell for voice modeling.',
     longDescription:
       'Concept exploration to integrate ChatGPT with Revit using pyRevit and RevitPythonShell aiming at voice-commanded modeling automation. Not pursued further.',
-    image: '/images/projects/revit-chatbot-llm.png',
+    image: '/images/projects/revit-chatbot-llm.webp',
     technologies: ['Python', 'pyRevit', 'RevitPythonShell', 'OpenAI API'],
     category: 'tool',
     year: '2024-2025',
@@ -192,7 +192,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Scripts for GeoJSON/qpdata I/O, MRXS→SVS, and SVS→DZI.',
     longDescription:
       'Developed scripts for QuPath including import/export of GeoJSON and qpdata, VIPS/pyvips-based MRXS to SVS conversion, SVS to DZI conversion, and related tasks.',
-    image: '/images/projects/qupath-scripting.png',
+    image: '/images/projects/qupath-scripting.webp',
     technologies: ['QuPath', 'Python', 'VIPS', 'pyvips', 'GeoJSON'],
     category: 'tool',
     year: '2024-2025',
@@ -204,7 +204,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Website built from scratch using React and TypeScript.',
     longDescription:
       'Corporate website implemented from scratch using React and TypeScript with a modern responsive UI and reusable component architecture.',
-    image: '/images/projects/startup-website.png',
+    image: '/images/projects/startup-website.webp',
     technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
     category: 'frontend',
     year: '2025',
@@ -216,7 +216,7 @@ export const projectsData: ProjectDataItem[] = [
     description: 'Automated rotating wheel captures and runs model inference per plate.',
     longDescription:
       'Demonstration system with React Vite UI and Flask backend coordinating an Arduino-driven rotating wheel holding four plates for separate models. After each iteration the wheel stops, an image is captured, inference runs, and detections are displayed as overlays.',
-    image: '/images/projects/arduino-flask-wheel-demo.png',
+    image: '/images/projects/arduino-flask-wheel-demo.webp',
     technologies: ['React', 'Vite', 'Flask', 'Arduino', 'OpenCV'],
     category: 'fullstack',
     year: '2025',

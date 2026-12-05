@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="185 50 760 690" fill="none">
+  <defs>
+    <linearGradient id="blade-light" x1="381" y1="113" x2="683" y2="584" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1F4F4"/>
+      <stop offset=".3" stop-color="#AEB8BF"/>
+      <stop offset=".58" stop-color="#E7EAEB"/>
+      <stop offset="1" stop-color="#707B83"/>
+    </linearGradient>
+    <linearGradient id="blade-shadow" x1="302" y1="450" x2="542" y2="674" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#59646C"/>
+      <stop offset=".48" stop-color="#CAD0D3"/>
+      <stop offset="1" stop-color="#747F86"/>
+    </linearGradient>
+    <linearGradient id="blade-cold" x1="541" y1="90" x2="802" y2="456" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E2E7E9"/>
+      <stop offset=".38" stop-color="#9AA6AE"/>
+      <stop offset=".7" stop-color="#D1D7DA"/>
+      <stop offset="1" stop-color="#56616A"/>
+    </linearGradient>
+    <linearGradient id="blade-back" x1="574" y1="334" x2="764" y2="625" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8F9AA1"/>
+      <stop offset=".53" stop-color="#D9DEE0"/>
+      <stop offset="1" stop-color="#67737B"/>
+    </linearGradient>
+    <linearGradient id="electric-edge" x1="424" y1="275" x2="591" y2="446" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B2EEFF"/>
+      <stop offset="1" stop-color="#4AA9D2"/>
+    </linearGradient>
+    <filter id="shadow" x="107" y="45" width="756" height="737" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="19"/>
+    </filter>
+    <radialGradient id="atmosphere" cx="0" cy="0" r="1" gradientTransform="matrix(0 287 -330 0 509 405)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D92A3" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#6D92A3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="509" cy="405" rx="330" ry="287" fill="url(#atmosphere)"/>
+  <path d="m228 641 146-152 44-111 13-101 57-113 74-55 146 108 66 91-92 144 119-31 61 93-155 152-157 32-119-39-126 39-77-57Z" fill="#05090D" fill-opacity=".32" filter="url(#shadow)"/>
+
+  <!-- Low left foot of one broad sheet. -->
+  <path d="m224 574 152-125 91 41-166 192-79-108Z" fill="#87939B"/>
+  <path d="m224 574 152-125 22 72-167 142-7-89Z" fill="url(#blade-shadow)"/>
+  <path d="m398 521 69-31 86 90-68 143-185-41 98-161Z" fill="#67737B"/>
+  <path d="m467 490 86 90-68 143-44-202 26-31Z" fill="#D2D7D9"/>
+
+  <!-- The tall, slanted fin rises from the fold. -->
+  <path d="m376 449 44-111 11-101 57-113 74-55 22 199-102 134-15 89-91-42Z" fill="url(#blade-light)"/>
+  <path d="m420 338 11-101 57-113 74-55 22 199-102 134-62-64Z" fill="#C8CFD2"/>
+  <path d="m488 124 74-55 22 199-102 134-15 89-44-34 32-116 33-217Z" fill="url(#blade-cold)"/>
+  <path d="m431 237 57-113 33 231-64 92-31-64 5-146Z" fill="#77848C"/>
+
+  <!-- A second plane turns away from the fin and reaches outward. -->
+  <path d="m482 402 102-134 146-108 66 91-92 144 119-31 61 93-155 152-157 32-119-39 68-143 61-57Z" fill="url(#blade-back)"/>
+  <path d="m584 268 146-108 66 91-92 144-68 57-67-50 15-134Z" fill="url(#blade-cold)"/>
+  <path d="m704 395 92-144 61 93-136 122-39-71 22 0Z" fill="#65717A"/>
+  <path d="m704 395 153-51 61 93-155 152-157 32 68-143 30-83Z" fill="#AAB3B8"/>
+  <path d="m704 395 153-51 61 93-155 152-99 14 67-143-27-65Z" fill="url(#blade-back)"/>
+  <path d="m557 580 68 32 138-23-99 14-157-32 50-143 68-33-68 143Z" fill="#5B6870"/>
+
+  <!-- Crisp fold seams, a small blue registration accent, and restrained highlights. -->
+  <path d="m376 449 44-111m11-101 57-113 74-55m22 199 146-108m-92 144-68 57m187-26 61-20m-216 264 68-143 148-33" stroke="#303B42" stroke-opacity=".66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m431 237 57-113m96 355 68-84 52-17" stroke="url(#electric-edge)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="431" cy="237" r="5" fill="#7FD7F5"/>
+  <path d="m398 194 33 43m-199 337 25 31m467-74 62 20" stroke="#7FD7F5" stroke-opacity=".7" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,12 @@
+.studio-contact{background:#20211f;color:#f3f0e8;padding:clamp(2.5rem,7vw,8rem) clamp(1.25rem,5vw,6rem) 2rem}
+.studio-contact__inner{max-width:1500px;margin:auto}
+.studio-contact__meta,.studio-contact__bottom{display:flex;flex-wrap:wrap;gap:1rem 2rem;font:500 .72rem/1.4 var(--font-mono,monospace);letter-spacing:.08em}
+.studio-contact__meta{justify-content:space-between;padding-bottom:1rem;border-bottom:1px solid #625f57}
+.studio-contact h2{font-family:var(--font-display,inherit);font-size:clamp(4rem,12vw,13rem);font-weight:600;letter-spacing:-.085em;line-height:.83;margin:clamp(2rem,7vw,7rem) 0 2rem}
+.studio-contact h2 span{color:#f05a28}
+.studio-contact__primary{display:inline-flex;align-items:center;gap:.5rem;font-size:clamp(1rem,2.8vw,2.5rem);border-bottom:1px solid;padding:.5rem 0}
+.studio-contact a:hover{color:#ff784d}
+.studio-contact__bottom{border-top:1px solid #625f57;margin-top:clamp(2.5rem,7vw,7rem);padding-top:1rem}
+.studio-contact__bottom>span{margin-right:auto}
+.studio-contact__bottom a{display:inline-flex;align-items:center;gap:.25rem}
+.studio-contact__bottom svg{width:1em;height:1em}

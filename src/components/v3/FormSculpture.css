@@ -1,0 +1,18 @@
+.form-sculpture-fallback {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  overflow: visible;
+  place-items: center;
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity .32s ease;
+}
+
+.form-sculpture-fallback[data-visible='false'] { opacity: 0; }
+.form-sculpture-fallback img { display: block; width: min(120%, 58rem); max-width: none; height: auto; filter: drop-shadow(0 2rem 2.6rem rgb(0 0 0 / 24%)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .form-sculpture-fallback { transition: none; }
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" fill="none">
+  <defs>
+    <linearGradient id="back-metal" x1="124" y1="98" x2="848" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27303E"/>
+      <stop offset=".15" stop-color="#A8AFBD"/>
+      <stop offset=".31" stop-color="#E1E4EA"/>
+      <stop offset=".48" stop-color="#737D8C"/>
+      <stop offset=".67" stop-color="#C7CDD6"/>
+      <stop offset=".84" stop-color="#525B69"/>
+      <stop offset="1" stop-color="#202631"/>
+    </linearGradient>
+    <linearGradient id="front-metal" x1="132" y1="729" x2="910" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B6472"/>
+      <stop offset=".17" stop-color="#D6DBE3"/>
+      <stop offset=".33" stop-color="#8D96A4"/>
+      <stop offset=".49" stop-color="#F0F1F3"/>
+      <stop offset=".64" stop-color="#B1B8C3"/>
+      <stop offset=".82" stop-color="#606A7A"/>
+      <stop offset="1" stop-color="#D6DAE1"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="379" y1="391" x2="551" y2="491" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121722"/>
+      <stop offset=".35" stop-color="#5F6A7B"/>
+      <stop offset=".67" stop-color="#CAD0D9"/>
+      <stop offset="1" stop-color="#586273"/>
+    </linearGradient>
+    <linearGradient id="edge-light" x1="160" y1="711" x2="854" y2="124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5271FF" stop-opacity="0"/>
+      <stop offset=".36" stop-color="#5271FF" stop-opacity=".62"/>
+      <stop offset=".57" stop-color="#E4E9FF" stop-opacity=".9"/>
+      <stop offset=".82" stop-color="#5271FF" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#5271FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cast-shadow" x="-20%" y="-20%" width="150%" height="155%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="19" result="blur"/>
+      <feOffset dy="24" result="offset"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#cast-shadow)">
+    <!-- Rear plane: one broad folded strip, with a bevel and an offset return. -->
+    <path d="M133 118C261 153 360 256 458 380L526 465C602 561 695 635 823 674L861 611C741 570 651 485 578 392L507 302C407 176 306 91 155 61Z" fill="#080A0F" stroke="#080A0F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M133 118C261 153 360 256 458 380L526 465C602 561 695 635 823 674L861 611C741 570 651 485 578 392L507 302C407 176 306 91 155 61Z" fill="url(#back-metal)"/>
+    <path d="M149 126C276 166 369 268 450 373L515 456C593 553 678 620 815 662" stroke="#F0F0EC" stroke-opacity=".48" stroke-width="3"/>
+    <path d="M153 82C281 112 365 191 454 302" stroke="#5271FF" stroke-opacity=".48" stroke-width="4"/>
+
+    <!-- Front plane turns through the crossing, then resolves into a cut end. -->
+    <path d="M82 698L142 758L407 517C453 475 493 433 535 386L635 274C711 189 801 128 921 91L894 17C760 58 657 127 562 225L463 329C417 377 373 416 326 458Z" fill="#080A0F" stroke="#080A0F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M82 698L142 758L407 517C453 475 493 433 535 386L635 274C711 189 801 128 921 91L894 17C760 58 657 127 562 225L463 329C417 377 373 416 326 458Z" fill="url(#front-metal)"/>
+    <path d="M103 700L148 744L414 504C459 463 501 420 544 373L646 262C725 176 817 114 905 83" stroke="url(#edge-light)" stroke-width="4"/>
+    <path d="M131 736L396 494C446 449 487 408 530 360L630 249" stroke="#F7F8FC" stroke-opacity=".57" stroke-width="2"/>
+
+    <!-- The central facet makes the crossing read as a crease, not a tube. -->
+    <path d="M407 517L463 329L535 386L493 433L453 475Z" fill="url(#facet)"/>
+    <path d="M407 517L463 329L478 343L431 489Z" fill="#F0F0EC" fill-opacity=".6"/>
+    <path d="M463 329L535 386L548 371L480 311Z" fill="#101620" fill-opacity=".75"/>
+    <path d="M416 507L466 347" stroke="#5271FF" stroke-opacity=".72" stroke-width="3"/>
+    <path d="M479 337L529 379" stroke="#F0F0EC" stroke-opacity=".58" stroke-width="2"/>
+  </g>
+</svg>

@@ -2,19 +2,10 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description:
-    "Get in touch with Nilesh Kowe for web development, AI/ML solutions, or collaboration opportunities.",
-  openGraph: {
-    title: "Contact | Nilesh Kowe",
-    description:
-      "Reach out to Nilesh Kowe for web development, AI/ML projects, or freelance collaborations.",
-  },
+  description: "Contact Nilesh Kowe, AI/ML engineer in Pune, to discuss a project or collaboration.",
+  alternates: { canonical: "/contact" },
 };
 
-export default function ContactLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function ContactLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return children;
 }
