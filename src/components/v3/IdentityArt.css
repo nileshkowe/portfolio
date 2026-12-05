@@ -1,0 +1,117 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/v3/brand/fonts/bricolage-latin.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/v3/brand/fonts/instrument-serif-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/v3/brand/fonts/instrument-serif-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --v3-night: #08090c;
+  --v3-titanium: #a8afbd;
+  --v3-paper: #f0f0ec;
+  --v3-electric: #5271ff;
+  --v3-font-display: "Bricolage Grotesque", "Geist", Arial, sans-serif;
+  --v3-font-serif: "Instrument Serif", Georgia, serif;
+  --v3-font-mono: var(--font-mono-stack, "Geist Mono", monospace);
+}
+
+.v3-identity-mark {
+  display: block;
+  flex: none;
+  color: currentColor;
+}
+
+.v3-identity-lockup {
+  display: inline-flex;
+  width: max-content;
+  align-items: center;
+  gap: 0.72rem;
+  color: var(--v3-paper);
+  text-decoration: none;
+}
+
+.v3-identity-lockup__type {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.v3-identity-lockup__name {
+  font-family: var(--v3-font-display);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.075em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.v3-identity-lockup__state {
+  color: var(--v3-titanium);
+  font-family: var(--v3-font-mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.11em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.v3-identity-lockup__state i {
+  color: var(--v3-electric);
+  font-style: normal;
+  padding: 0 0.18rem;
+}
+
+.v3-identity-wordmark {
+  display: block;
+  width: min(100%, 22.5rem);
+  height: auto;
+}
+
+.v3-identity-ribbon {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  overflow: visible;
+  place-items: center;
+  pointer-events: none;
+  transform-origin: 50% 52%;
+  will-change: transform, opacity;
+  transition: transform 220ms linear, opacity 220ms linear;
+}
+
+.v3-identity-ribbon__image {
+  display: block;
+  width: min(90vw, 76rem);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2rem 2.6rem rgba(0, 0, 0, 0.34));
+  user-select: none;
+}
+
+@media (max-width: 700px) {
+  .v3-identity-lockup { gap: 0.58rem; }
+  .v3-identity-lockup__mark { width: 1.85rem; height: 1.85rem; }
+  .v3-identity-lockup__name { font-size: 0.7rem; }
+  .v3-identity-lockup__state { font-size: 0.49rem; }
+  .v3-identity-ribbon__image { width: 126vw; max-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v3-identity-ribbon { transition: none; }
+}

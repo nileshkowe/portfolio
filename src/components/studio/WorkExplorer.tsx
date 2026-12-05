@@ -64,7 +64,7 @@ export default function WorkExplorer() {
     <section className="studio-explorer" id="projects" aria-labelledby="projects-title">
       <div className="studio-explorer__inner">
         <div className="studio-explorer__topline">
-          <Link href="/#work" className="studio-explorer__back">← BACK TO WORK</Link>
+          <Link href="/?atlas=overview" className="studio-explorer__back">← SPATIAL ATLAS</Link>
           <span>PROJECT INDEX / {String(projects.length).padStart(2, "0")}</span>
         </div>
 
@@ -154,7 +154,7 @@ export default function WorkExplorer() {
 
         <footer className="studio-explorer__footer">
           <span>END OF INDEX / NILESH KOWE</span>
-          <Link href="/#contact">Have a project in mind? <ArrowUpRight aria-hidden="true" /></Link>
+          <Link href="/contact">Have a project in mind? <ArrowUpRight aria-hidden="true" /></Link>
         </footer>
       </div>
     </section>

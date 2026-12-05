@@ -4,3 +4,21 @@
 .studio-error h1{font-family:var(--font-display,inherit);font-size:clamp(3rem,8vw,8rem);max-width:13ch;font-weight:650;letter-spacing:-.075em;line-height:.95;margin:1rem 0 2rem}
 .studio-error a{text-decoration:underline;text-underline-offset:.3em}
 :where(section,footer)[id]{scroll-margin-top:6rem}
+.v3-lab-heading {
+  padding: clamp(7rem, 15vw, 14rem) clamp(1.25rem, 7vw, 8rem) clamp(2rem, 5vw, 6rem);
+  background: #08090c;
+  color: #f0f0ec;
+}
+.v3-lab-heading p:first-child {
+  color: #a8afbd;
+  font-size: .75rem;
+  letter-spacing: .12em;
+}
+.v3-lab-heading h1 {
+  margin: .4em 0 .25em;
+  max-width: 12ch;
+  font-size: clamp(3.25rem, 11vw, 12rem);
+  line-height: .87;
+  letter-spacing: -.078em;
+  font-weight: 650;
+}
