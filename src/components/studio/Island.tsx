@@ -268,14 +268,9 @@ export default function Island() {
             <span className="studio-island__capsule-affordance" aria-hidden="true">{mode === "rest" ? <ArrowDownRight /> : <X />}</span>
           </button>
 
-          <button
-            className="studio-island__progress-track"
-            type="button"
-            aria-label={`Scroll progress ${progress} percent. Open progress details.`}
-            onClick={() => changeMode("progress")}
-          >
+          <div className="studio-island__progress-track" role="progressbar" aria-label="Scroll progress" aria-valuenow={progress}>
             <span className="studio-island__progress-fill" style={{ width: `${progress}%` }} />
-          </button>
+          </div>
 
           <motion.div
             ref={panelRef}
@@ -316,6 +311,7 @@ export default function Island() {
               <div className="studio-island__spatial-actions" aria-label="Portfolio actions">
                 <button type="button" onClick={() => changeMode("search")}><Search aria-hidden="true" /> Search</button>
                 <button type="button" onClick={() => changeMode("contact")}><Mail aria-hidden="true" /> Contact</button>
+                <button type="button" onClick={() => changeMode("progress")}>Reading progress</button>
                 <button type="button" onClick={() => changeMode("feedback")}><CircleHelp aria-hidden="true" /> Feedback</button>
                 <Link href="/projects" onClick={closePanel}><ArrowUpRight aria-hidden="true" /> Whole archive</Link>
                 <a href="/documents/NILESH_CV_26.pdf" target="_blank" rel="noreferrer"><Download aria-hidden="true" /> Résumé</a>

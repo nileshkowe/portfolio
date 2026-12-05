@@ -282,7 +282,7 @@
   border: 0;
   border-radius: 99px;
   background: rgba(241, 239, 232, 0.13);
-  cursor: pointer;
+  cursor: default;
 }
 
 .studio-island__progress-fill {
