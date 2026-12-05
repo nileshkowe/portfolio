@@ -224,11 +224,12 @@ export default function Island() {
     progress: "Page progress",
   };
 
-  const currentLabel = pathname === "/" && progress < 2
-    ? (isAtTop ? "Home" : sections.find(({ id }) => id === activeSection)?.label ?? "Work")
-    : pathname === "/projects"
-      ? "Project archive"
-      : currentProject?.title ?? sections.find(({ id }) => id === activeSection)?.label ?? "Home";
+  const visibleSection = pathname === "/"
+    ? (isAtTop ? undefined : activeSection)
+    : sections.find(({ id }) => pathname === "/" + id)?.id;
+  const currentLabel = currentProject?.title
+    ?? (visibleSection === "projects" ? "Project archive" : sections.find(({ id }) => id === visibleSection)?.label)
+    ?? "Home";
 
   return (
     <header
@@ -289,7 +290,7 @@ export default function Island() {
           {mode === "nav" && (
             <div className="studio-island__nav-view">
               <p className="studio-island__eyebrow">INDEX <span>— 2026</span></p>
-              <Link className="studio-island__nav-home" href="/" onClick={closePanel}>
+              <Link className="studio-island__nav-home" href="/" aria-current={pathname === "/" && !visibleSection ? "page" : undefined} onClick={closePanel}>
                 <span><small>00</small> Home</span><ArrowUpRight aria-hidden="true" />
               </Link>
               <nav className="studio-island__nav-grid" aria-label="Main navigation">
@@ -297,7 +298,8 @@ export default function Island() {
                   <a
                     key={section.id}
                     className="studio-island__nav-link"
-                    data-active={activeSection === section.id}
+                    data-active={visibleSection === section.id}
+                    aria-current={visibleSection === section.id ? "location" : undefined}
                     href={getSectionHref(section.id, pathname)}
                     onClick={(event) => navigateToSection(event, section.id)}
                   >
@@ -308,7 +310,7 @@ export default function Island() {
                 ))}
               </nav>
               <div className="studio-island__panel-bottom">
-                <span>Currently at <b>{sections.find(({ id }) => id === activeSection)?.label}</b></span>
+                <span>Currently at <b>{currentLabel}</b></span>
                 <span>SCROLL <b>{String(progress).padStart(2, "0")}%</b></span>
               </div>
               <div className="studio-island__spatial-actions" aria-label="Portfolio actions">
@@ -417,7 +419,7 @@ export default function Island() {
           {mode === "progress" && (
             <div className="studio-island__progress-view">
               <div className="studio-island__progress-stat"><span className="studio-island__eyebrow">YOU’RE {progress}% THROUGH</span><strong>{String(progress).padStart(2, "0")}<small>%</small></strong></div>
-              <div className="studio-island__progress-copy"><p>Current section</p><h2>{sections.find(({ id }) => id === activeSection)?.label ?? "Work"}<span>.</span></h2><a href={getSectionHref(activeSection, pathname)} onClick={closePanel}>Jump to section <ArrowRight aria-hidden="true" /></a></div>
+              <div className="studio-island__progress-copy"><p>Current section</p><h2>{currentLabel}<span>.</span></h2><a href={visibleSection ? getSectionHref(visibleSection, pathname) : pathname} onClick={closePanel}>Jump to section <ArrowRight aria-hidden="true" /></a></div>
               <button className="studio-island__progress-close" type="button" onClick={closePanel} aria-label="Close progress details"><ChevronDown aria-hidden="true" /></button>
             </div>
           )}
