@@ -1182,6 +1182,9 @@
 
   .v3-atlas__project-portal {
     display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-content: normal;
     align-items: stretch;
     gap: 13px;
     padding: 21px 16px 25px;
@@ -1217,4 +1220,8 @@
   .v3-atlas__project-portal > .v3-atlas__back-world {
     order: 6;
   }
+}
+
+@media (max-width: 700px) {
+  .v3-atlas__project-portal > * { flex-shrink: 0; }
 }
