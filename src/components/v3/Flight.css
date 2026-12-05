@@ -1,0 +1,20 @@
+.flight{--night:#050811;min-height:100svh;position:relative;isolation:isolate;display:grid;align-items:end;overflow:hidden;background:radial-gradient(ellipse at 63% 40%,#263567 0,#101934 32%,var(--night) 71%);color:#f4f2eb;padding:clamp(7rem,14vh,11rem) max(6vw,1.25rem) max(6vh,2rem)}
+.flight__sky{position:absolute;inset:0;z-index:-2;background-image:radial-gradient(circle,#c5d2fa 1px,transparent 1.4px),radial-gradient(circle,#8292c2 1px,transparent 1.25px);background-size:117px 137px,173px 109px;background-position:7px 12px,65px 49px;opacity:.32;mask-image:linear-gradient(#000 60%,transparent)}
+.flight__planet{position:absolute;z-index:-1;right:-8vw;top:-16vw;width:min(83vw,1150px);aspect-ratio:1;border-radius:50%;background:#0f1828 url('/v3/flight-world.svg') center/cover no-repeat;box-shadow:0 0 4rem #5a85ff47,0 0 15rem #4767c64d;transform-origin:68% 42%;animation:flight-arrival 1.65s cubic-bezier(.15,.7,.19,1) both}
+.flight__horizon{position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#050811 0%,#050811b0 25%,transparent 65%);pointer-events:none}
+.flight__copy{max-width:66rem;align-self:end}
+.flight__copy h1{margin:0;font:720 clamp(4.2rem,12vw,13rem)/.76 var(--v3-font-display,Arial,sans-serif);letter-spacing:-.085em}
+.flight__copy h1 em{display:block;margin:.2em 0 0 .78em;font:italic 400 .69em/.92 var(--v3-font-serif,Georgia,serif);letter-spacing:-.045em;color:#b8c9ff}
+.flight__copy p{max-width:36ch;color:#d1d9ef;font-size:clamp(.96rem,1.35vw,1.16rem);line-height:1.6;margin:1.6rem 0}
+.flight__copy a,.flight__action{display:inline-flex;align-items:center;gap:1.25rem;border:1px solid #b6c5fc6e;padding:.82rem 1rem;color:#f4f2eb;font:600 .7rem var(--font-mono-stack,monospace);letter-spacing:.07em;text-transform:uppercase}
+.flight__index{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-top:1.9rem;color:#b6c3e7;font:500 .7rem/1.4 var(--font-mono-stack,monospace)}
+@keyframes flight-arrival{from{transform:translate3d(26%, -22%,0) scale(.62)}to{transform:translate3d(0,0,0) scale(1)}}
+@media(max-width:650px){.flight{padding-bottom:max(3.4rem,env(safe-area-inset-bottom));padding-inline:1.2rem}.flight__planet{width:118vw;right:-35vw;top:13svh}.flight__copy h1{font-size:clamp(4rem,16vw,7rem)}.flight__copy h1 em{margin-left:.36em}.flight__index{font-size:.63rem}}
+@media(prefers-reduced-motion:reduce){.flight__planet{animation:none}}
+@media (prefers-reduced-motion: no-preference) {
+  .v3-atlas__dialog { animation: flight-atlas-in .62s cubic-bezier(.18,.74,.18,1) both; }
+}
+@keyframes flight-atlas-in {
+  from { opacity: .28; transform: translate3d(0,3.5vh,0) scale(.92); }
+  to { opacity: 1; transform: none; }
+}
